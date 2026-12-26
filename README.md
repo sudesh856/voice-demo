@@ -14,7 +14,7 @@ This repository is for application and demonstration purposes. It does not train
 | Before and after WAV files | Generated in `out/` |
 | Speaker audition WAV files | Generated in `out/` |
 | Windows SAPI 5 stretch test | Verified with the three demo voices |
-| 60 to 90 second demo video | Not done |
+| 60 to 90 second demo video | [Watch the demo](https://youtu.be/rYsgQQY8Hks) |
 
 The generated WAV files and model weights are intentionally not included in the public repository.
 
