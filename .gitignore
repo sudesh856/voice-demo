@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Downloaded models and archives
+model.tar.bz2
+*.onnx
+*.onnx.json
+vits-piper-en_US-libritts_r-medium/
+
+# Generated audio and video
+out/
+*.wav
+*.mp4
+*.mkv
+*.avi
+
+# External engine clone and build output
+spoken-players-voicepack/
+
+# Rust build output
+target/
+Cargo.lock
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and signing material
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt

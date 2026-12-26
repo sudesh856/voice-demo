@@ -1,0 +1,5 @@
+{
+  "human": {"speaker": 10, "speed": 1.0,  "pitch": 0,  "line": "Stay close. The road to Stormwatch is not safe at night."},
+  "dwarf": {"speaker": 45, "speed": 1.05, "pitch": -2, "line": "Pour me another! We march when the barrel is empty."},
+  "orc":   {"speaker": 92, "speed": 0.9,  "pitch": -4, "line": "You dare enter our camp? Speak quickly, outsider."}
+}
